@@ -1,0 +1,23 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OAuth credentials & tokens (NEVER commit)
+credentials.json
+client_secret*.json
+token_*.json
+
+# Runtime state, logs & backups
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.bak*
+*.tmp*
+migration_status.txt
+
+# macOS
+.DS_Store
